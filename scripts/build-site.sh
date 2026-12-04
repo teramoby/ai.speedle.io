@@ -23,6 +23,14 @@ mkdir -p "$out"
 
 site_files=(
   404.html
+  aauth/draft.css
+  aauth/index.html
+  aauth/draft-hardt-aauth-budgets-zh-cn/index.html
+  aauth/draft-hardt-aauth-events-zh-cn/index.html
+  aauth/draft-hardt-aauth-r3-zh-cn/index.html
+  aauth/draft-hardt-aauth-supervision-zh-cn/index.html
+  aauth/draft-hardt-httpbis-signature-key-zh-cn/index.html
+  aauth/draft-hardt-oauth-aauth-protocol-zh-cn/index.html
   CNAME
   app.js
   apple-touch-icon.png

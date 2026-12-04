@@ -1,0 +1,108 @@
+.draft-document { overflow-wrap: anywhere; }
+.draft-width { max-width: 900px; }
+.draft-masthead {
+  padding-block: 48px 40px;
+  border-bottom: 1px solid var(--line-purple);
+  background: linear-gradient(135deg, var(--white) 0%, var(--tint-light) 55%, var(--tint-strong) 118%);
+}
+.draft-masthead h1 { margin: 0 0 18px; }
+.draft-notice { max-width: 720px; color: var(--muted); }
+.draft-notice strong { color: var(--ink); }
+.draft-document .draft-notice p { margin-bottom: 8px; }
+.draft-document .draft-notice p:last-child { margin-bottom: 0; }
+.draft-body { padding-block: 40px 96px; }
+.draft-body h2 { margin: 44px 0 16px; font-size: clamp(1.55rem, 3vw, 2.15rem); line-height: 1.25; }
+.draft-body h3 { margin: 32px 0 12px; font-size: 1.3rem; line-height: 1.45; }
+.draft-body h4, .draft-body h5, .draft-body h6 { margin: 24px 0 10px; font-size: 1.16rem; line-height: 1.45; }
+.draft-document :is(p, ol, ul, dl) { margin: 0 0 16px; }
+.draft-body :is(ol, ul) { padding-inline-start: 24px; }
+.draft-body li :is(ul, ol) { margin: 8px 0; }
+.draft-body li { margin-block: 4px; }
+.draft-document a { color: var(--primary-dark); text-decoration: underline; text-underline-offset: 3px; }
+.draft-document a.selfRef { text-decoration: none; }
+.draft-document a.selfRef:hover { text-decoration: underline; }
+.draft-document a.pilcrow { margin-inline-start: 7px; text-decoration: none; color: var(--muted); }
+.draft-document a.pilcrow:not(:focus) { opacity: 0; }
+.draft-document :is(p, li, table, .sourcecode):hover > a.pilcrow { opacity: 1; }
+.draft-body nav {
+  background: var(--tint-light);
+  border: 1px solid var(--line-purple);
+  border-radius: 16px;
+  padding: 18px 24px;
+  margin: 0 0 24px;
+}
+.draft-body nav h2 { margin: 0 0 16px; }
+.draft-body nav ul { list-style: none; }
+.draft-body nav > ul { padding-inline-start: 0; }
+.draft-body nav ul:last-child, .draft-body nav p { margin-bottom: 0; }
+.draft-body dl#identifiers {
+  display: grid;
+  grid-template-columns: minmax(5em, max-content) minmax(0, 1fr);
+  gap: 4px 16px;
+  margin: 0 0 28px;
+}
+.draft-body dt { font-weight: 600; }
+.draft-body dd { margin: 0; }
+.draft-body .reference dt { margin-top: 12px; }
+.draft-document .toplink, .draft-document .docinfo { font-size: .88rem; }
+.draft-body code { font: 500 .9rem var(--mono); }
+.draft-body pre {
+  max-width: 100%;
+  overflow: auto;
+  white-space: pre;
+  margin: 16px 0;
+  padding: 16px 18px;
+  font: 500 .9rem/1.8 var(--mono);
+  color: var(--ink);
+  background: var(--soft);
+  border: 1px solid var(--line-purple);
+  border-left: 4px solid var(--accent-light);
+  border-radius: 14px;
+}
+.draft-body :not(pre)>code { color: var(--primary-dark); background: var(--tint-light); padding: 0 4px; }
+.draft-table-wrap { overflow-x: auto; margin: 16px 0; }
+.draft-body table { width: 100%; border-collapse: collapse; }
+.draft-body :is(th, td) { border: 1px solid var(--line); padding: 8px 12px; text-align: left; vertical-align: top; }
+.draft-body th { font-weight: 600; background: var(--tint-light); }
+.draft-body svg { max-width: 100%; height: auto; }
+.draft-body figure { margin: 16px 0; }
+
+@media (max-width: 720px) {
+  .draft-masthead { padding-block: 32px 28px; }
+  .draft-body { padding-block: 28px 68px; }
+  .draft-body nav { padding: 16px; }
+  .draft-body :is(ul, ol) { padding-inline-start: 16px; }
+}
+
+@media print {
+  .site-header, .site-footer, .skip-link, .draft-document .pilcrow, .draft-document .toplink { display: none !important; }
+  .draft-masthead { padding: 0; background: none; border: 0; }
+  .draft-width { width: 100%; }
+  .draft-body { padding: 0; }
+  .draft-body pre { white-space: pre-wrap; background: none; border: 1px solid var(--line); }
+}
+
+.draft-index .draft-index-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.draft-index .draft-index-list li { margin: 0; }
+.draft-index-list li + li { border-top: 1px solid var(--line); }
+.draft-index-list a {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  column-gap: 16px;
+  row-gap: 4px;
+  padding: 14px 20px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.draft-index-list a:is(:hover, :focus-visible) { background: var(--tint-light); text-decoration: underline; }
+.draft-index-list li:first-child a { border-radius: 15px 15px 0 0; }
+.draft-index-list li:last-child a { border-radius: 0 0 15px 15px; }
+.draft-index-edition { color: var(--muted); font-size: .88rem; font-weight: 400; }
