@@ -158,10 +158,12 @@ assets/og-image.png is the 1200×630 share image: the Speedle | AI lock-up and
 page headline on the site's white and light-purple background. Its text repeats
 page copy; it adds no claims.
 
-The four assets/social-*.svg files are the speedle.io footer icons recoloured
+The email, Google Groups, GitHub and Discord SVGs are the speedle.io footer icons recoloured
 from white to AI ink (#182034), without path edits. The Google Groups icon is
 from Google Material Icons; its notice and Apache 2.0 license are included in
 assets/Google-Groups-NOTICE.txt and assets/Material-Icons-LICENSE.txt.
+The X logo comes from the [X Brand Toolkit](https://about.x.com/en/who-we-are/brand-toolkit)
+and uses the black variant for the light footer.
 
 Speedle continues Oracle Speedle and is maintained by the original developers.
 Speedle is licensed under UPL 1.0. Contact: contact@speedle.io.
