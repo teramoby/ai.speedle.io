@@ -59,7 +59,7 @@ Speedle AI has two parts. **Use AI to manage access** shows how AI helps design,
 - [Speedle Engine](https://engine.speedle.io/): the open-source authorization engine and the SPDL policy language. Chinese: [中文首页](https://engine.speedle.io/zh/). Japanese: [日本語ホーム](https://engine.speedle.io/ja/). Korean: [한국어 홈](https://engine.speedle.io/ko/). Spanish: [Inicio en español](https://engine.speedle.io/es/).
 - [Speedle Engine llms.txt](https://engine.speedle.io/llms.txt): the engine site's guide for AI models, including SPDL details.
 - [Speedle Cloud llms.txt](https://cloud.speedle.io/llms.txt): the hosted service's guide for AI models.
-- [Speedle source on GitHub](https://github.com/teramoby/speedle-plus): Universal Permissive License (UPL) 1.0.
+- [Speedle source on GitHub](https://github.com/teramoby/speedle-engine): Universal Permissive License (UPL) 1.0.
 - [Speedle SDK repository](https://github.com/teramoby/speedle-sdk): source and reference for the six language clients.
 
 ## Optional

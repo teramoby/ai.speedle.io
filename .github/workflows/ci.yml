@@ -21,7 +21,7 @@ jobs:
       - name: Check out Speedle tools
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
-          repository: teramoby/speedle-plus
+          repository: teramoby/speedle-engine
           ref: 46a4f90a6338332352006c328371d04fc5b6106f
           path: speedle-plus
           persist-credentials: false
