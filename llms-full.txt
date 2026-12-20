@@ -222,7 +222,7 @@ A runnable local sample with PMS, ADS and the custom function, including the ato
 - Speedle Cloud llms.txt: https://cloud.speedle.io/llms.txt
 - Speedle Engine: https://engine.speedle.io/ (Chinese: https://engine.speedle.io/zh/, Japanese: https://engine.speedle.io/ja/, Korean: https://engine.speedle.io/ko/, Spanish: https://engine.speedle.io/es/)
 - Speedle Cloud (sign-in opens soon): https://cloud.speedle.io/
-- Speedle source code (UPL 1.0): https://github.com/teramoby/speedle-plus
+- Speedle source code (UPL 1.0): https://github.com/teramoby/speedle-engine
 - Speedle SDK: https://github.com/teramoby/speedle-sdk
 - Speedle MCP: https://github.com/teramoby/speedle-mcp
 - Speedle documentation: https://engine.speedle.io/docs/ (Chinese: https://engine.speedle.io/zh/docs/, Japanese: https://engine.speedle.io/ja/docs/, Korean: https://engine.speedle.io/ko/docs/, Spanish: https://engine.speedle.io/es/docs/)
