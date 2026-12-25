@@ -522,6 +522,12 @@ for (const [html, file, footerLabel] of [
   [spanishPatternsHtml, 'es/patterns/index.html', 'Productos Speedle']
 ]) {
   const footerFamily = (html.match(/<nav class="footer-family"[\s\S]*?<\/nav>/) || [])[0] || '';
+  const social = html.match(/<nav class="social"[\s\S]*?<\/nav>/)?.[0] || '';
+  const links = [...social.matchAll(/<a href="([^"]+)"/g)].map(match => match[1]);
+  check(links.length === 6 && links[0] === 'mailto:contact@speedle.io' &&
+    links[1] === 'mailto:discuss@lists.speedle.io' &&
+    links[2] === 'https://groups.google.com/forum/#!forum/speedle-users',
+    `${file}: the six community links must start with contact, mailing list and Google Groups`);
   check(footerFamily.startsWith(`<nav class="footer-family" aria-label="${footerLabel}">`), `${file}: footer product navigation must use its localized accessible label`);
   check(!/<h[1-6]\b/.test(footerFamily), `${file}: footer products must not have a column heading`);
   check((footerFamily.match(/<li>/g) || []).length === 3, `${file}: footer must contain exactly three product links`);
